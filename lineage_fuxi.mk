@@ -31,4 +31,4 @@ AVIUM_IS_OFFICIAL := true
 WITH_GMS := true
 AVIUM_FORCE_SET_FAKE_PROP := true
 
-BUILD_FINGERPRINT := Xiaomi/fuxi/fuxi:16/BP2A.250605.031.A3/OS3.0.2.0.WMCCNXM:user/release-keys
+BUILD_FINGERPRINT := Xiaomi/fuxi/fuxi:16/BP2A.250605.031.A3/OS3.0.307.0.WMCCNXM:user/release-keys
